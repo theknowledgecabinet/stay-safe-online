@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB" data-site="friendly">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linux flaw lets USB devices take control · Stay Safe Online</title>
+<meta name="description" content="Researchers have found a flaw in Linux systems that allows a malicious USB device to take full control of a machine without a user logging in.">
+<meta name="theme-color" content="#fff4e6">
+<link rel="icon" type="image/png" sizes="32x32" href="/stay-safe-online/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/stay-safe-online/assets/icon-180.png">
+<link rel="manifest" href="/stay-safe-online/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Stay Safe Online" href="/stay-safe-online/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Stay Safe Online">
+<meta property="og:title" content="Linux flaw lets USB devices take control">
+<meta property="og:description" content="Researchers have found a flaw in Linux systems that allows a malicious USB device to take full control of a machine without a user logging in.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/stay-safe-online/2026/12/03/linux-flaw-lets-usb-devices-take-control/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/stay-safe-online/assets/media/615/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/stay-safe-online/assets/site.css">
+<script src="/stay-safe-online/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/stay-safe-online/"><img src="/stay-safe-online/assets/icon-192.png" alt="" width="36" height="36"><span>Stay Safe Online</span></a>
+    <div class="tools"><a class="search-link" href="/stay-safe-online/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/stay-safe-online/section/scams/">Scams and fraud</a><a href="/stay-safe-online/section/breaches/">Data breaches</a><a href="/stay-safe-online/section/updates/">Updates to install</a><a href="/stay-safe-online/section/advice/">Advice and guidance</a><a href="/stay-safe-online/podcast/">Podcast</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<a class="pill" style="--c:#0f766e" href="/stay-safe-online/section/updates/">Updates to install</a>
+<h1>Linux flaw lets USB devices take control</h1>
+<p class="standfirst">Researchers have found a flaw in Linux systems that allows a malicious USB device to take full control of a machine without a user logging in.</p>
+<p class="dateline"><time datetime="2026-12-03T06:26:24+00:00">Thursday 3 December 2026, 6.26am</time></p>
+<figure class="hero"><img src="/stay-safe-online/assets/media/615/large.webp" srcset="/stay-safe-online/assets/media/615/card.webp 480w, /stay-safe-online/assets/media/615/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-98232" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<section class="happened"><h2>What happened</h2><p>A security team called Drivesec has identified a weakness in the Linux operating system. They say a specially made USB stick can trick a computer into running harmful commands. This happens automatically when the device is plugged in. The computer does not need to open any files or have a user signed in.</p><p>The flaw is in the Linux kernel, which is the core part of the operating system that manages hardware. When a USB drive is connected, the kernel scans it to see what it is. The researchers say this scan can be tricked into leaking sensitive information and changing system settings. This allows the attacker to gain &#x27;root&#x27; access, which is the highest level of control on the system.</p><p>Drivesec demonstrated this on a standard Linux system. They noted that the first two attempts failed, but the third succeeded. The team did not report any real-world attacks or victims. They described their work as a proof of concept to show the risk exists.</p><p>The problem affects Linux systems running version 6.5 or newer that have not been updated. It is particularly relevant for devices with accessible USB ports, such as payment terminals, EV chargers, or public kiosks. The fix was released in September 2026.</p></section>
+<section class="box affected"><h2>Am I affected?</h2><p>The sources say the flaw affects unpatched Linux systems running version 6.5 or newer that support USB storage. It requires physical access to a USB port. The sources do not say who is affected in the UK specifically, but you should check if you use Linux-based devices like servers or specialised hardware.</p></section>
+<section class="box todo"><h2>What to do</h2><ul class="ticks"><li>Check if your Linux devices are running version 6.5 or newer.</li><li>Update your Linux systems to the latest version to get the fix.</li><li>Remove any USB devices you do not recognise from your computer.</li><li>Consider blocking USB storage on devices that do not need it.</li></ul></section>
+<section class="sources"><h2>Where this comes from</h2><ul><li><a href="https://cybersecuritynews.com/new-usb2shell-attack/" rel="noopener">Cyber Security News</a></li><li><a href="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html" rel="noopener">The Hacker News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-98232" rel="noopener">Official record for CVE-2026-98232 (NVD, CISA)</a></li></ul>
+<p class="checked">Every fact here was checked against these sources before we published it.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">For the technical detail, see <a href="https://theknowledgecabinet.github.io/threat-desk/">Threat Desk</a></p>
+  <p>Stay Safe Online: Scams, breaches and online safety, in plain English. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/stay-safe-online/about/">How it works</a> · <a href="/stay-safe-online/feed.xml">RSS</a> · <a href="/stay-safe-online/podcast.xml">Podcast feed</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
