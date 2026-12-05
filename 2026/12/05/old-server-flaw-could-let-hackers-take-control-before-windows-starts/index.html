@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB" data-site="friendly">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Old server flaw could let hackers take control before Windows starts · Stay Safe Online</title>
+<meta name="description" content="A bug in server startup software could allow remote attackers to take control of machines before the operating system loads, but it only affects specific network setups.">
+<meta name="theme-color" content="#fff4e6">
+<link rel="icon" type="image/png" sizes="32x32" href="/stay-safe-online/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/stay-safe-online/assets/icon-180.png">
+<link rel="manifest" href="/stay-safe-online/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Stay Safe Online" href="/stay-safe-online/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Stay Safe Online">
+<meta property="og:title" content="Old server flaw could let hackers take control before Windows starts">
+<meta property="og:description" content="A bug in server startup software could allow remote attackers to take control of machines before the operating system loads, but it only affects specific network setups.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/stay-safe-online/2026/12/05/old-server-flaw-could-let-hackers-take-control-before-windows-starts/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/stay-safe-online/assets/media/792/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/stay-safe-online/assets/site.css">
+<script src="/stay-safe-online/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/stay-safe-online/"><img src="/stay-safe-online/assets/icon-192.png" alt="" width="36" height="36"><span>Stay Safe Online</span></a>
+    <div class="tools"><a class="search-link" href="/stay-safe-online/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/stay-safe-online/section/scams/">Scams and fraud</a><a href="/stay-safe-online/section/breaches/">Data breaches</a><a href="/stay-safe-online/section/updates/">Updates to install</a><a href="/stay-safe-online/section/advice/">Advice and guidance</a><a href="/stay-safe-online/podcast/">Podcast</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<a class="pill" style="--c:#0f766e" href="/stay-safe-online/section/updates/">Updates to install</a>
+<h1>Old server flaw could let hackers take control before Windows starts</h1>
+<p class="standfirst">A bug in server startup software could allow remote attackers to take control of machines before the operating system loads, but it only affects specific network setups.</p>
+<p class="dateline"><time datetime="2026-12-05T06:39:04+00:00">Saturday 5 December 2026, 6.39am</time></p>
+<figure class="hero"><img src="/stay-safe-online/assets/media/792/large.webp" srcset="/stay-safe-online/assets/media/792/card.webp 480w, /stay-safe-online/assets/media/792/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-97631" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<section class="happened"><h2>What happened</h2><p>Researchers found a critical flaw in TianoCore EDK II, an open-source codebase used to build UEFI firmware. This is the software that runs before your computer’s main operating system, like Windows or Linux, starts up. The bug, tracked as CVE-2026-97631, has a severity score of 9.5 out of 10. It dates back to 2008 and allows a remote attacker to take control of a vulnerable server without needing a login or user interaction.</p><p>The flaw only works when a machine is trying to boot over the network using PXE. PXE, short for Preboot Execution Environment, lets a computer load its startup software from a network server. During this process, the software listens for network error messages. A mistake in how it handles these messages can cause the system to hang or allow unauthorised code to run. This risk applies to servers that use PXE for setup or recovery, as well as diskless systems that network boot every time.</p><p>Google’s researchers demonstrated that Secure Boot does not prevent this specific type of firmware memory corruption. The bug can be exploited across routed networks without controlling the boot server. However, systems that never enter PXE mode do not open the vulnerable listener. Google says standard Compute Engine virtual machines do not boot over external PXE networks and need no customer action.</p><p>TianoCore merged the fix on 15 October 2026 and published its security advisory a week later. The patch corrects the copy limits for both IPv4 and IPv6 and adds tests to catch the same error in future changes. An upstream fix does not update a server already in service. Operators should check their hardware vendor’s firmware release notes for the CVE and confirm that the update covers their exact model.</p></section>
+<section class="box affected"><h2>Am I affected?</h2><p>The sources say the flaw affects servers that use PXE for setup or recovery and diskless systems that network boot every time. A machine that normally starts from a local drive can still be exposed if PXE remains enabled as a fallback. The sources don&#x27;t say who is affected in terms of home users, but you can check if your device uses network boot by looking at your BIOS settings or contacting your hardware vendor.</p></section>
+<section class="box todo"><h2>What to do</h2><ul class="ticks"><li>Check if your server or device uses PXE network boot; if not, you are likely not affected.</li><li>If you use PXE, check your hardware vendor’s firmware release notes for the fix to CVE-2026-97631.</li><li>Disable PXE where it is not needed to reduce risk.</li><li>If network boot is essential, restrict access to provisioning networks and test any filters before rollout.</li></ul></section>
+<section class="sources"><h2>Where this comes from</h2><ul><li><a href="https://cybersecuritynews.com/18-year-old-firmware-vulnerability/" rel="noopener">Cyber Security News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-97631" rel="noopener">Official record for CVE-2026-97631 (NVD, CISA)</a></li></ul>
+<p class="checked">Every fact here was checked against these sources before we published it.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">For the technical detail, see <a href="https://theknowledgecabinet.github.io/threat-desk/">Threat Desk</a></p>
+  <p>Stay Safe Online: Scams, breaches and online safety, in plain English. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/stay-safe-online/about/">How it works</a> · <a href="/stay-safe-online/feed.xml">RSS</a> · <a href="/stay-safe-online/podcast.xml">Podcast feed</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
