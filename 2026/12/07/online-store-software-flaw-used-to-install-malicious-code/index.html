@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB" data-site="friendly">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online store software flaw used to install malicious code · Stay Safe Online</title>
+<meta name="description" content="A weakness in OpenMage, a platform used by some online shops, was exploited to give attackers control of servers.">
+<meta name="theme-color" content="#fff4e6">
+<link rel="icon" type="image/png" sizes="32x32" href="/stay-safe-online/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/stay-safe-online/assets/icon-180.png">
+<link rel="manifest" href="/stay-safe-online/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Stay Safe Online" href="/stay-safe-online/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Stay Safe Online">
+<meta property="og:title" content="Online store software flaw used to install malicious code">
+<meta property="og:description" content="A weakness in OpenMage, a platform used by some online shops, was exploited to give attackers control of servers.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/stay-safe-online/2026/12/07/online-store-software-flaw-used-to-install-malicious-code/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/stay-safe-online/assets/media/892/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/stay-safe-online/assets/site.css">
+<script src="/stay-safe-online/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/stay-safe-online/"><img src="/stay-safe-online/assets/icon-192.png" alt="" width="36" height="36"><span>Stay Safe Online</span></a>
+    <div class="tools"><a class="search-link" href="/stay-safe-online/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/stay-safe-online/section/scams/">Scams and fraud</a><a href="/stay-safe-online/section/breaches/">Data breaches</a><a href="/stay-safe-online/section/updates/">Updates to install</a><a href="/stay-safe-online/section/advice/">Advice and guidance</a><a href="/stay-safe-online/podcast/">Podcast</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<a class="pill" style="--c:#0f766e" href="/stay-safe-online/section/updates/">Updates to install</a>
+<h1>Online store software flaw used to install malicious code</h1>
+<p class="standfirst">A weakness in OpenMage, a platform used by some online shops, was exploited to give attackers control of servers.</p>
+<p class="dateline"><time datetime="2026-12-07T15:51:12+00:00">Monday 7 December 2026, 3.51pm</time></p>
+<figure class="hero"><img src="/stay-safe-online/assets/media/892/large.webp" srcset="/stay-safe-online/assets/media/892/card.webp 480w, /stay-safe-online/assets/media/892/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="A cracked crate revealing glowing malicious code in a warehouse." decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<section class="happened"><h2>What happened</h2><p>OpenMage maintainers disclosed on 3 December 2026 that a flaw in version 20.19.1 was exploited. This allowed attackers to install a web shell, which is a piece of code that gives them remote access to the server.</p><p>The security advisory describes one real-world attack. It does not say how many other stores were affected or whether customer data was stolen. The flaw is separate from other recent threats to Magento-based stores.</p><p>The issue occurred in the part of the software that handles product images. It did not properly check if files were actually images or if they were being saved in the right place. An earlier fix covered adding images but missed the function for replacing them.</p><p>OpenMage rated the flaw as Medium, but says stores should treat it as High when combined with another weakness. The project credited a GitHub user with reporting the flaw and writing the fix.</p></section>
+<section class="box affected"><h2>Am I affected?</h2><p>The sources do not say who is affected. If you run an online store using OpenMage, check your software version. If you are a customer, the sources do not say if your data was stolen, so watch for unusual activity on your accounts.</p></section>
+<section class="box todo"><h2>What to do</h2><ul class="ticks"><li>If you run a store, update OpenMage to version 20.18.6, 20.19.4, or 21.0.0-beta7 immediately.</li><li>If you cannot update right away, block access to the legacy API if you do not use it.</li><li>Check your web server settings to ensure it cannot run code from the media folder.</li><li>If you suspect a breach, review your product gallery records and compare web files with a clean copy.</li></ul></section>
+<section class="sources"><h2>Where this comes from</h2><ul><li><a href="https://cybersecuritynews.com/openmage-magento-zero-day-flaw/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Every fact here was checked against these sources before we published it.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">For the technical detail, see <a href="https://theknowledgecabinet.github.io/threat-desk/">Threat Desk</a></p>
+  <p>Stay Safe Online: Scams, breaches and online safety, in plain English. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/stay-safe-online/about/">How it works</a> · <a href="/stay-safe-online/feed.xml">RSS</a> · <a href="/stay-safe-online/podcast.xml">Podcast feed</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
