@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB" data-site="friendly">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenSSH changes default key type for secure connections · Stay Safe Online</title>
+<meta name="description" content="OpenSSH developers have changed the default type of security key created by a common command, a move that affects how some automated systems set up secure connections.">
+<meta name="theme-color" content="#fff4e6">
+<link rel="icon" type="image/png" sizes="32x32" href="/stay-safe-online/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/stay-safe-online/assets/icon-180.png">
+<link rel="manifest" href="/stay-safe-online/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Stay Safe Online" href="/stay-safe-online/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Stay Safe Online">
+<meta property="og:title" content="OpenSSH changes default key type for secure connections">
+<meta property="og:description" content="OpenSSH developers have changed the default type of security key created by a common command, a move that affects how some automated systems set up secure connections.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/stay-safe-online/2026/12/09/openssh-changes-default-key-type-for-secure-connections/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/stay-safe-online/assets/media/984/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/stay-safe-online/assets/site.css">
+<script src="/stay-safe-online/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/stay-safe-online/"><img src="/stay-safe-online/assets/icon-192.png" alt="" width="36" height="36"><span>Stay Safe Online</span></a>
+    <div class="tools"><a class="search-link" href="/stay-safe-online/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/stay-safe-online/section/scams/">Scams and fraud</a><a href="/stay-safe-online/section/breaches/">Data breaches</a><a href="/stay-safe-online/section/updates/">Updates to install</a><a href="/stay-safe-online/section/advice/">Advice and guidance</a><a href="/stay-safe-online/podcast/">Podcast</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<a class="pill" style="--c:#0f766e" href="/stay-safe-online/section/updates/">Updates to install</a>
+<h1>OpenSSH changes default key type for secure connections</h1>
+<p class="standfirst">OpenSSH developers have changed the default type of security key created by a common command, a move that affects how some automated systems set up secure connections.</p>
+<p class="dateline"><time datetime="2026-12-09T06:30:07+00:00">Wednesday 9 December 2026, 6.30am</time></p>
+<figure class="hero"><img src="/stay-safe-online/assets/media/984/large.webp" srcset="/stay-safe-online/assets/media/984/card.webp 480w, /stay-safe-online/assets/media/984/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="A vault keyhole changing from gold to blue, symbolizing a security update." decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<section class="happened"><h2>What happened</h2><p>OpenSSH developers changed their development branch on 3 December 2026. Now, if you use the standard command to create a new security key without extra options, it will create an ECDSA P-384 key instead of an Ed25519 key. This change has not yet appeared in a stable, official release of the software.</p><p>The change comes after an NSA advisory urging operators of U.S. National Security Systems to accelerate their move to post-quantum cryptography. The advisory lists EdDSA, the family that includes Ed25519, among algorithms not approved under the cited NSA suites. However, the change does not mean the old Ed25519 keys are broken or unsafe. Existing keys will not be deleted or changed, and you can still create new Ed25519 keys if you specifically ask for them.</p><p>This update matters most for scripts and guides that automatically create keys. If these tools use the new development version, they will create a different type of key even though the command looks the same. For most people, this is a background change that does not require immediate action.</p><p>OpenSSH is also testing new signature methods that combine traditional security with protection against future quantum computers. These new hybrid options are not turned on by default yet. The current default remains the standard ECDSA P-384 key.</p></section>
+<section class="box affected"><h2>Am I affected?</h2><p>The sources say this change affects scripts and setup guides that run the key creation command without specifying a type. It does not affect existing keys or stable software versions already installed on your devices. The sources don&#x27;t say who is affected.</p></section>
+<section class="box todo"><h2>What to do</h2><ul class="ticks"><li>Check your OpenSSH release notes before updating any deployment guides.</li><li>Do not replace working Ed25519 keys solely because of this development change.</li><li>If you manage automated systems, pin the key type in your scripts to avoid unexpected changes.</li></ul></section>
+<section class="sources"><h2>Where this comes from</h2><ul><li><a href="https://cybersecuritynews.com/openssh-ecdsa-p-384-default-key/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Every fact here was checked against these sources before we published it.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">For the technical detail, see <a href="https://theknowledgecabinet.github.io/threat-desk/">Threat Desk</a></p>
+  <p>Stay Safe Online: Scams, breaches and online safety, in plain English. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/stay-safe-online/about/">How it works</a> · <a href="/stay-safe-online/feed.xml">RSS</a> · <a href="/stay-safe-online/podcast.xml">Podcast feed</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
