@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB" data-site="friendly">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft fixes flaw in Entra Connect Sync · Stay Safe Online</title>
+<meta name="description" content="Microsoft has released a fix for a security gap that could allow an attacker with existing access to take over a privileged account.">
+<meta name="theme-color" content="#fff4e6">
+<link rel="icon" type="image/png" sizes="32x32" href="/stay-safe-online/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/stay-safe-online/assets/icon-180.png">
+<link rel="manifest" href="/stay-safe-online/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Stay Safe Online" href="/stay-safe-online/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Stay Safe Online">
+<meta property="og:title" content="Microsoft fixes flaw in Entra Connect Sync">
+<meta property="og:description" content="Microsoft has released a fix for a security gap that could allow an attacker with existing access to take over a privileged account.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/stay-safe-online/2026/12/11/microsoft-fixes-flaw-in-entra-connect-sync/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/stay-safe-online/assets/media/1238/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/stay-safe-online/assets/site.css">
+<script src="/stay-safe-online/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/stay-safe-online/"><img src="/stay-safe-online/assets/icon-192.png" alt="" width="36" height="36"><span>Stay Safe Online</span></a>
+    <div class="tools"><a class="search-link" href="/stay-safe-online/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/stay-safe-online/section/scams/">Scams and fraud</a><a href="/stay-safe-online/section/breaches/">Data breaches</a><a href="/stay-safe-online/section/updates/">Updates to install</a><a href="/stay-safe-online/section/advice/">Advice and guidance</a><a href="/stay-safe-online/podcast/">Podcast</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<a class="pill" style="--c:#0f766e" href="/stay-safe-online/section/updates/">Updates to install</a>
+<h1>Microsoft fixes flaw in Entra Connect Sync</h1>
+<p class="standfirst">Microsoft has released a fix for a security gap that could allow an attacker with existing access to take over a privileged account.</p>
+<p class="dateline"><time datetime="2026-12-11T16:09:33+00:00">Friday 11 December 2026, 4.09pm</time></p>
+<figure class="hero"><img src="/stay-safe-online/assets/media/1238/large.webp" srcset="/stay-safe-online/assets/media/1238/card.webp 480w, /stay-safe-online/assets/media/1238/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-20961" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<section class="happened"><h2>What happened</h2><p>Microsoft released a security update on 8 December 2026 for a flaw in Microsoft Entra Connect Sync. This tool links accounts in a company’s local system to accounts in Microsoft’s cloud. The flaw, tracked as CVE-2026-20961, is an authorisation failure. This means the system did not properly check if a user had the right to perform a specific action.</p><p>According to Microsoft, an attacker with significant permissions in the local directory could use this flaw. They could link an account they control to a privileged cloud account. This would let them take over that identity and gain administrative access. Microsoft rated the flaw as Important and said it is less likely to be exploited.</p><p>The fix arrived in the December 2026 Patch Tuesday release. It stops the sync service from linking accounts when the cloud account already has a specific role or is linked to another record. Microsoft says the update blocks this &#x27;hard matching&#x27; process to prevent account takeover.</p><p>This issue is separate from a previous incident in November. That incident involved confirmed access to contact data through a cloud monitoring service. This new flaw is a potential risk, not a confirmed breach. Microsoft advises organisations to monitor their systems for specific errors related to this fix.</p></section>
+<section class="box affected"><h2>Am I affected?</h2><p>The sources do not say who is affected. This flaw affects organisations that use Microsoft Entra Connect Sync to link local and cloud accounts. It does not affect individual home users directly, as it requires an attacker to already have significant permissions inside a company&#x27;s system.</p></section>
+<section class="box todo"><h2>What to do</h2><ul class="ticks"><li>If you work for an organisation, ensure your IT team installs the December 2026 security updates.</li><li>Check that your company&#x27;s IT team is monitoring for &#x27;InvalidHardMatch&#x27; errors in their sync logs.</li><li>Keep your personal Microsoft account passwords unique and use multi-factor authentication to protect your own identity.</li></ul></section>
+<section class="sources"><h2>Where this comes from</h2><ul><li><a href="https://cybersecuritynews.com/syncjacking-entra-connect-0-day/" rel="noopener">Cyber Security News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-20961" rel="noopener">Official record for CVE-2026-20961 (NVD, CISA)</a></li></ul>
+<p class="checked">Every fact here was checked against these sources before we published it.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">For the technical detail, see <a href="https://theknowledgecabinet.github.io/threat-desk/">Threat Desk</a></p>
+  <p>Stay Safe Online: Scams, breaches and online safety, in plain English. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/stay-safe-online/about/">How it works</a> · <a href="/stay-safe-online/feed.xml">RSS</a> · <a href="/stay-safe-online/podcast.xml">Podcast feed</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
